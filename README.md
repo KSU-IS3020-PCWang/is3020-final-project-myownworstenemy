@@ -2,10 +2,10 @@
 
 ## Student and Project Information
 
-- Student name:
-- GitHub username:
-- Project title:
-- Application purpose:
+- Student name: Bryson Bueno
+- GitHub username: myownworstenemy
+- Project title: Clothing Resale Tracker
+- Application purpose: The purpose of this resale tracker is to keep better record of inventory and revenue over time from selling clothes you no longer wear or need.
 
 ## How to Run the Application
 

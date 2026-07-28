@@ -82,13 +82,26 @@ def ask_for_id(question):
         except ValueError:
             print("enter a whole number")
 
+def ask_for_text(question):
+    """Asks for text and repeats until the answer has no comma and is not blank."""
+    while True:
+        answer = input(question)
+
+        # a comma would split one field into two and make the saved row unreadable
+        if "," in answer:
+            print("commas are not allowed")
+        elif answer == "":
+            print("this cannot be blank")
+        else:
+            return answer
+
 def add_item(inventory):
     """User is asked to enter the item's details and is added to the inventory when completed"""
-    brand = input("brand: ")
-    item_name = input("item type: ")
-    size = input("size: ")
-    condition = input("condition: ")
-    platform = input("platform: ")
+    brand = ask_for_text("brand: ")
+    item_name = ask_for_text("item type: ")
+    size = ask_for_text("size: ")
+    condition = ask_for_text("condition: ")
+    platform = ask_for_text("platform: ")
     cost = ask_for_number("acquisition price: ")
     list_price = ask_for_number("listing price: ")
 
@@ -174,7 +187,7 @@ def mark_sold(inventory):
         return
 
     sale_price = ask_for_number("final sale price: ")
-    date_sold = input("date sold: ")
+    date_sold = ask_for_text("date sold: ")
 
     item["sale_price"] = sale_price
     item["date_sold"] = date_sold
@@ -198,6 +211,13 @@ def update_status(inventory):
     print("4. shipped")
     print("5. completed")
     choice = input("choose new status: ")
+
+    # sold, shipped, and completed all mean the item sold, so it needs a sale price first
+    if choice == "3" or choice == "4" or choice == "5":
+        if item["sale_price"] == 0.0:
+            print("this item has no sale price yet")
+            print("use option 4 on the main menu to mark it sold")
+            return
 
     if choice == "1":
         item["status"] = "listed"

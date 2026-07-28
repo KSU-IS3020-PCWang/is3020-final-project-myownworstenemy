@@ -78,4 +78,7 @@ First run had no data file existing to test the auto generation of it as well as
 
 ## AI Use
 
-Complete `AI_USAGE.md` and summarize the most important AI-assisted improvements here.
+-Added a new function named ask_for_text() that will prevent from lines breaking when a comma is used in item description.
+-Fixed a bug with update_status() where an item can be marked as sold with no sales price, which can affect the earnings summary.
+-Added a quality of life addition to the delete item option, allowing a whole "yes/no" instead of "y/n".
+

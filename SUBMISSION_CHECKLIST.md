@@ -9,8 +9,8 @@
 - [x] Each meaningful function has a clear docstring.
 - [x] Important logic blocks and non-obvious lines have useful comments.
 - [x] `README.md` is complete.
-- [ ] `AI_USAGE.md` is complete.
-- [ ] I pushed the commit `Original version before AI improvement`.
+- [x] `AI_USAGE.md` is complete.
+- [x] I pushed the commit `Original version before AI improvement`.
 - [ ] I pushed the commit `Final version after AI improvement`.
 - [ ] Both required commits appear in the GitHub repository history.
 - [ ] My final GitHub commit appears in the repository history.
